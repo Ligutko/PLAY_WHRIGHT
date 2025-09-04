@@ -1,0 +1,41 @@
+{
+  "module": "text_generation",
+  "total_searches": 4,
+  "search_urls": [
+    {
+      "url": "https://github.com/search?q=ollama python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "ollama python client github",
+      "expected": "Клієнти для роботи з Ollama LLM"
+    },
+    {
+      "url": "https://github.com/search?q=openai python language:Python stars:>500&type=repositories&s=stars&o=desc",
+      "query": "openai python sdk github",
+      "expected": "Офіційні та неофіційні OpenAI SDK"
+    },
+    {
+      "url": "https://github.com/search?q=anthropic claude python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "anthropic claude python sdk",
+      "expected": "Claude API інтеграція"
+    },
+    {
+      "url": "https://github.com/search?q=llm inference python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "local llm inference python",
+      "expected": "Локальні LLM сервери"
+    }
+  ],
+  "playwright_commands": [
+    "\n# Пошук 1: ollama python client github\n# Очікується: Клієнти для роботи з Ollama LLM\n# URL: https://github.com/search?q=ollama python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=ollama python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_generation_1.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 2: openai python sdk github\n# Очікується: Офіційні та неофіційні OpenAI SDK\n# URL: https://github.com/search?q=openai python language:Python stars:>500&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=openai python language:Python stars:>500&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_generation_2.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 3: anthropic claude python sdk\n# Очікується: Claude API інтеграція\n# URL: https://github.com/search?q=anthropic claude python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=anthropic claude python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_generation_3.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 4: local llm inference python\n# Очікується: Локальні LLM сервери\n# URL: https://github.com/search?q=llm inference python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=llm inference python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_generation_4.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n"
+  ],
+  "extraction_fields": [
+    "repository_name",
+    "stars_count",
+    "description",
+    "language",
+    "license",
+    "last_updated",
+    "topics"
+  ]
+}

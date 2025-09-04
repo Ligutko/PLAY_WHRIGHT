@@ -1,0 +1,223 @@
+{
+  "analysis_date": "2025-08-11",
+  "objective": "Двомовна озвучка одним голосом (UA+EN)",
+  "search_results": {
+    "total_found": 5,
+    "criteria_analysis": {
+      "python_repos": 5,
+      "high_stars": 5,
+      "recent_updates": 5,
+      "good_license": 1,
+      "all_criteria": 1
+    },
+    "top_recommendations": [
+      {
+        "full_name": "mezbaul-h/june",
+        "name": "june",
+        "owner": "mezbaul-h",
+        "description": "Local voice chatbot for engaging conversations, powered by Ollama, Hugging Face Transformers, and  Coqui TTS Toolkit",
+        "stars": 781,
+        "forks": 53,
+        "language": "Python",
+        "license": "MIT License",
+        "created_at": "2024-06-03T16:09:46+00:00",
+        "updated_at": "2025-08-08T17:15:07+00:00",
+        "is_recent": true,
+        "url": "https://github.com/mezbaul-h/june",
+        "clone_url": "https://github.com/mezbaul-h/june.git",
+        "topics": [
+          "ai",
+          "assistant-chat-bots",
+          "chatbot",
+          "chatbots",
+          "cli-app",
+          "command-line-tool",
+          "coqui-tts",
+          "huggingface",
+          "large-language-models",
+          "llm",
+          "python",
+          "speech-recognition",
+          "speech-to-text",
+          "text-to-speech",
+          "whisper"
+        ],
+        "has_readme": true,
+        "languages": [
+          "Python",
+          "Shell",
+          "Makefile"
+        ],
+        "last_commit": "2024-08-12T13:04:53Z",
+        "main_language_percent": 97.43097643097643,
+        "recommendation_score": 473.00000000000006
+      }
+    ],
+    "bilingual_analysis": {
+      "categories": {
+        "hugging_face_native": [
+          {
+            "full_name": "mezbaul-h/june",
+            "name": "june",
+            "owner": "mezbaul-h",
+            "description": "Local voice chatbot for engaging conversations, powered by Ollama, Hugging Face Transformers, and  Coqui TTS Toolkit",
+            "stars": 781,
+            "forks": 53,
+            "language": "Python",
+            "license": "MIT License",
+            "created_at": "2024-06-03T16:09:46+00:00",
+            "updated_at": "2025-08-08T17:15:07+00:00",
+            "is_recent": true,
+            "url": "https://github.com/mezbaul-h/june",
+            "clone_url": "https://github.com/mezbaul-h/june.git",
+            "topics": [
+              "ai",
+              "assistant-chat-bots",
+              "chatbot",
+              "chatbots",
+              "cli-app",
+              "command-line-tool",
+              "coqui-tts",
+              "huggingface",
+              "large-language-models",
+              "llm",
+              "python",
+              "speech-recognition",
+              "speech-to-text",
+              "text-to-speech",
+              "whisper"
+            ],
+            "has_readme": true,
+            "languages": [
+              "Python",
+              "Shell",
+              "Makefile"
+            ],
+            "last_commit": "2024-08-12T13:04:53Z",
+            "main_language_percent": 97.43097643097643,
+            "recommendation_score": 473.00000000000006
+          }
+        ],
+        "multilingual_models": [],
+        "voice_cloning": [
+          {
+            "full_name": "mezbaul-h/june",
+            "name": "june",
+            "owner": "mezbaul-h",
+            "description": "Local voice chatbot for engaging conversations, powered by Ollama, Hugging Face Transformers, and  Coqui TTS Toolkit",
+            "stars": 781,
+            "forks": 53,
+            "language": "Python",
+            "license": "MIT License",
+            "created_at": "2024-06-03T16:09:46+00:00",
+            "updated_at": "2025-08-08T17:15:07+00:00",
+            "is_recent": true,
+            "url": "https://github.com/mezbaul-h/june",
+            "clone_url": "https://github.com/mezbaul-h/june.git",
+            "topics": [
+              "ai",
+              "assistant-chat-bots",
+              "chatbot",
+              "chatbots",
+              "cli-app",
+              "command-line-tool",
+              "coqui-tts",
+              "huggingface",
+              "large-language-models",
+              "llm",
+              "python",
+              "speech-recognition",
+              "speech-to-text",
+              "text-to-speech",
+              "whisper"
+            ],
+            "has_readme": true,
+            "languages": [
+              "Python",
+              "Shell",
+              "Makefile"
+            ],
+            "last_commit": "2024-08-12T13:04:53Z",
+            "main_language_percent": 97.43097643097643,
+            "recommendation_score": 473.00000000000006
+          }
+        ],
+        "ukrainian_specific": [],
+        "production_ready": []
+      }
+    }
+  },
+  "implementation_plan": {
+    "project": "AI Video Lesson Generator - Bilingual TTS",
+    "objective": "Одним голосом озвучувати український та англійський текст",
+    "approach": "Hugging Face локальні моделі",
+    "recommended_models": [
+      {
+        "primary": "mezbaul-h/june",
+        "type": "Hugging Face Native",
+        "reason": "Найкраща інтеграція з HF екосистемою"
+      }
+    ],
+    "implementation_phases": {
+      "phase_1": {
+        "name": "Дослідження та налаштування",
+        "tasks": [
+          "Завантажити та протестувати топ TTS моделі",
+          "Оцінити якість української мови",
+          "Протестувати консистентність голосу",
+          "Виміряти швидкість генерації"
+        ],
+        "duration": "1-2 тижні"
+      },
+      "phase_2": {
+        "name": "Інтеграція та оптимізація",
+        "tasks": [
+          "Інтегрувати вибрану модель в систему",
+          "Створити pipeline для двомовного тексту",
+          "Оптимізувати швидкість inference",
+          "Налаштувати voice consistency"
+        ],
+        "duration": "2-3 тижні"
+      },
+      "phase_3": {
+        "name": "Тестування та продакшн",
+        "tasks": [
+          "Комплексне тестування на різних текстах",
+          "Налаштування для продакшну",
+          "Створення fallback стратегій",
+          "Документація та інструкції"
+        ],
+        "duration": "1-2 тижні"
+      }
+    },
+    "technical_requirements": {
+      "hardware": {
+        "gpu": "NVIDIA GPU з 8+ GB VRAM (рекомендовано)",
+        "ram": "16+ GB RAM",
+        "storage": "10+ GB для моделей"
+      },
+      "software": {
+        "python": "3.8+",
+        "torch": "2.0+",
+        "transformers": "4.30+",
+        "additional": [
+          "torchaudio",
+          "librosa",
+          "soundfile"
+        ]
+      }
+    },
+    "integration_strategy": {
+      "approach": "Hugging Face Transformers Pipeline",
+      "model_loading": "Локальне кешування моделей",
+      "inference": "Batch processing для ефективності",
+      "language_detection": "Автоматичне визначення мови",
+      "voice_consistency": "Speaker embedding збереження"
+    }
+  },
+  "code_examples": {
+    "bark_example": "\n# Приклад використання Bark для двомовної озвучки\nfrom transformers import BarkModel, BarkProcessor\nimport torch\n\nclass BilingualBarkTTS:\n    def __init__(self):\n        self.model = BarkModel.from_pretrained(\"suno/bark\")\n        self.processor = BarkProcessor.from_pretrained(\"suno/bark\")\n        \n    def synthesize_bilingual(self, text_ua, text_en, voice_preset=\"v2/en_speaker_6\"):\n        # Українська частина\n        inputs_ua = self.processor(text_ua, voice_preset=voice_preset, return_tensors=\"pt\")\n        audio_ua = self.model.generate(**inputs_ua)\n        \n        # Англійська частина  \n        inputs_en = self.processor(text_en, voice_preset=voice_preset, return_tensors=\"pt\")\n        audio_en = self.model.generate(**inputs_en)\n        \n        return audio_ua, audio_en\n",
+    "coqui_example": "\n# Приклад використання Coqui TTS для двомовної озвучки\nfrom TTS.api import TTS\nimport torch\n\nclass BilingualCoquiTTS:\n    def __init__(self):\n        # Модель з підтримкою багатьох мов\n        self.tts = TTS(\"tts_models/multilingual/multi-dataset/xtts_v2\")\n        \n    def synthesize_with_speaker_cloning(self, text_ua, text_en, speaker_wav):\n        # Клонування голосу з зразка\n        audio_ua = self.tts.tts(\n            text=text_ua, \n            speaker_wav=speaker_wav, \n            language=\"uk\"\n        )\n        \n        audio_en = self.tts.tts(\n            text=text_en,\n            speaker_wav=speaker_wav,\n            language=\"en\"  \n        )\n        \n        return audio_ua, audio_en\n",
+    "pipeline_example": "\n# Повний pipeline для AI Video Lesson Generator\nimport librosa\nimport soundfile as sf\nfrom pathlib import Path\n\nclass VideoLessonTTSPipeline:\n    def __init__(self, model_type=\"bark\"):\n        if model_type == \"bark\":\n            self.tts = BilingualBarkTTS()\n        elif model_type == \"coqui\":\n            self.tts = BilingualCoquiTTS()\n    \n    def process_lesson_script(self, script_segments):\n        \"\"\"Обробити сегменти уроку з мішаним контентом\"\"\"\n        audio_segments = []\n        \n        for segment in script_segments:\n            if segment[\"language\"] == \"ukrainian\":\n                audio = self.tts.synthesize_ukrainian(segment[\"text\"])\n            elif segment[\"language\"] == \"english\":\n                audio = self.tts.synthesize_english(segment[\"text\"])\n            \n            audio_segments.append({\n                \"audio\": audio,\n                \"start_time\": segment[\"start_time\"],\n                \"duration\": len(audio) / 22050  # sample rate\n            })\n        \n        return audio_segments\n    \n    def save_combined_audio(self, audio_segments, output_path):\n        \"\"\"Зберегти комбіноване аудіо\"\"\"\n        # Об'єднати всі сегменти\n        combined_audio = self.combine_audio_segments(audio_segments)\n        sf.write(output_path, combined_audio, 22050)\n"
+  }
+}

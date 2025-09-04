@@ -1,0 +1,41 @@
+{
+  "module": "text_generation",
+  "search_date": "2025-08-11",
+  "total_searches": 4,
+  "searches": [
+    {
+      "search_number": 1,
+      "query": "ollama python client github",
+      "url": "https://github.com/search?q=ollama+python+language%3APython+stars%3A%3E100&type=repositories&s=stars&o=desc",
+      "repositories": [],
+      "status": "ready_for_playwright"
+    },
+    {
+      "search_number": 2,
+      "query": "openai python sdk github",
+      "url": "https://github.com/search?q=openai+python+language%3APython+stars%3A%3E500&type=repositories&s=stars&o=desc",
+      "repositories": [],
+      "status": "ready_for_playwright"
+    },
+    {
+      "search_number": 3,
+      "query": "anthropic claude python sdk",
+      "url": "https://github.com/search?q=anthropic+claude+python+language%3APython+stars%3A%3E50&type=repositories&s=stars&o=desc",
+      "repositories": [],
+      "status": "ready_for_playwright"
+    },
+    {
+      "search_number": 4,
+      "query": "local llm inference python",
+      "url": "https://github.com/search?q=llm+inference+python+language%3APython+stars%3A%3E100&type=repositories&s=stars&o=desc",
+      "repositories": [],
+      "status": "ready_for_playwright"
+    }
+  ],
+  "next_steps": [
+    "1. Запустити Playwright MCP browser",
+    "2. Виконати пошук по кожному URL",
+    "3. Зібрати дані про репозиторії",
+    "4. Проаналізувати результати"
+  ]
+}

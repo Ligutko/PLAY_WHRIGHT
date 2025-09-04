@@ -1,0 +1,97 @@
+{
+  "demo_date": "2025-08-11",
+  "modules_searched": 5,
+  "total_components": 15,
+  "search_results": [
+    {
+      "module": "📝 Text Generation (LLM)",
+      "url": "https://github.com/search?q=ollama+python+language%3APython+stars%3A%3E100&type=repositories",
+      "found": [
+        {
+          "name": "ollama/ollama-python",
+          "stars": "5.3k"
+        },
+        {
+          "name": "huggingface/transformers",
+          "stars": "148k"
+        },
+        {
+          "name": "openai/openai-python",
+          "stars": "25k"
+        }
+      ]
+    },
+    {
+      "module": "🔊 Text-to-Speech (TTS)",
+      "url": "https://github.com/search?q=coqui+tts+python&type=repositories",
+      "found": [
+        {
+          "name": "coqui-ai/TTS",
+          "stars": "33k"
+        },
+        {
+          "name": "suno-ai/bark",
+          "stars": "36k"
+        },
+        {
+          "name": "snakers4/silero-models",
+          "stars": "5k"
+        }
+      ]
+    },
+    {
+      "module": "⏱️ Audio Synchronization",
+      "url": "https://github.com/search?q=whisper+forced+alignment&type=repositories",
+      "found": [
+        {
+          "name": "m-bain/whisperX",
+          "stars": "12k"
+        },
+        {
+          "name": "openai/whisper",
+          "stars": "72k"
+        },
+        {
+          "name": "readbeyond/aeneas",
+          "stars": "2.5k"
+        }
+      ]
+    },
+    {
+      "module": "🎬 Video Rendering",
+      "url": "https://github.com/search?q=moviepy+video+editing&type=repositories",
+      "found": [
+        {
+          "name": "Zulko/moviepy",
+          "stars": "12.5k"
+        },
+        {
+          "name": "3b1b/manim",
+          "stars": "66k"
+        },
+        {
+          "name": "kkroening/ffmpeg-python",
+          "stars": "10k"
+        }
+      ]
+    },
+    {
+      "module": "⚙️ API Framework",
+      "url": "https://github.com/search?q=fastapi+python+framework&type=repositories",
+      "found": [
+        {
+          "name": "tiangolo/fastapi",
+          "stars": "79k"
+        },
+        {
+          "name": "hoffstadt/DearPyGui",
+          "stars": "13k"
+        },
+        {
+          "name": "celery/celery",
+          "stars": "25k"
+        }
+      ]
+    }
+  ]
+}

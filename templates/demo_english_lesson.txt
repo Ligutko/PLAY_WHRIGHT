@@ -1,0 +1,104 @@
+# Past Simple vs Present Perfect - Урок англійської
+
+[UA] Привіт! Мене звати Олександра, і сьогодні ми розберемо одну з найскладніших тем для українців - відмінність між Past Simple та Present Perfect.
+
+[UA] Багато студентів плутають ці часи, тому що в українській мові ми говоримо "Я робив" і для завершеної дії в минулому, і для дії, що має зв'язок з теперішнім часом.
+
+[UA] Але в англійській це два абсолютно різні часи! Давайте розберемося.
+
+## Теоретична частина
+
+[UA] Past Simple - це простий минулий час. Ми використовуємо його для дій, які відбулися в минулому і повністю завершилися. Важливо - у нас є чіткий час, коли це сталося.
+
+[EN] I went to London last year.
+[UA] Я їздив до Лондона минулого року.
+
+[EN] She finished her homework yesterday.
+[UA] Вона закінчила домашнє завдання вчора.
+
+[UA] Present Perfect - це теперішній досконалий час. Ми використовуємо його для дій, які розпочалися в минулому, але мають зв'язок з теперішнім часом. Час не вказуємо!
+
+[EN] I have been to London.
+[UA] Я був у Лондоні. (досвід, який у мене є зараз)
+
+[EN] She has finished her homework.
+[UA] Вона закінчила домашнє завдання. (результат зараз готовий)
+
+## Практичні приклади
+
+[UA] Давайте порівняємо речення:
+
+[EN] I lived in Kyiv for 5 years. (Past Simple)
+[UA] Я жив у Києві 5 років. (але зараз вже не живу)
+
+[EN] I have lived in Kyiv for 5 years. (Present Perfect)
+[UA] Я живу в Києві вже 5 років. (і досі живу)
+
+[UA] Бачите різницю? В першому випадку дія завершена, в другому - триває.
+
+[UA] Ще приклади:
+
+[EN] Did you eat breakfast? (Past Simple)
+[UA] Ти снідав? (питаю про конкретний момент сьогодні вранці)
+
+[EN] Have you eaten breakfast? (Present Perfect)
+[UA] Ти вже снідав? (цікавить поточний стан - голодний чи ні)
+
+## Сигнальні слова
+
+[UA] Щоб не плутатися, запам'ятайте сигнальні слова:
+
+**Past Simple:**
+[EN] yesterday, last week, in 2020, when I was young, two hours ago
+[UA] вчора, минулого тижня, у 2020 році, коли я був молодим, дві години тому
+
+**Present Perfect:**
+[EN] just, already, yet, never, ever, since, for, recently
+[UA] щойно, вже, ще (не), ніколи, коли-небудь, з тих пір, протягом, нещодавно
+
+## Вправи
+
+[UA] Спробуйте самі! Що правильно?
+
+[EN] I _____ this movie yesterday. (watched / have watched)
+[UA] Правильно: I watched this movie yesterday. (Past Simple, бо є "yesterday")
+
+[EN] I _____ this movie before. (watched / have watched)  
+[UA] Правильно: I have watched this movie before. (Present Perfect, бо є "before" - досвід)
+
+[UA] Ще одне:
+
+[EN] She _____ to Paris three times. (went / has been)
+[UA] Правильно: She has been to Paris three times. (Present Perfect, бо це досвід)
+
+[EN] She _____ to Paris last summer. (went / has been)
+[UA] Правильно: She went to Paris last summer. (Past Simple, бо є "last summer")
+
+## Типові помилки українців
+
+[UA] Найчастіші помилки:
+
+**Помилка 1:**
+[EN] ❌ I have seen him yesterday.
+[EN] ✅ I saw him yesterday.
+[UA] Не можна використовувати Present Perfect з конкретним часом в минулому!
+
+**Помилка 2:**
+[EN] ❌ Did you ever go to Italy?
+[EN] ✅ Have you ever been to Italy?
+[UA] Для досвіду використовуємо Present Perfect, не Past Simple!
+
+**Помилка 3:**
+[EN] ❌ I live here since 2010.
+[EN] ✅ I have lived here since 2010.
+[UA] Для дії, що триває з певного моменту, потрібен Present Perfect!
+
+## Заохочення
+
+[UA] Не хвилюйтеся, якщо спочатку складно! Ця тема важка навіть для носіїв мови. Головне - практикуватися щодня.
+
+[UA] Запам'ятайте просте правило: якщо можете сказати КОЛИ саме - Past Simple. Якщо важливий результат ЗАРАЗ - Present Perfect.
+
+[UA] Ви молодці, що вивчаєте англійську! З кожним уроком ви стаєте ближче до своєї мети.
+
+[UA] До зустрічі на наступному уроці! Практикуйтеся, і все вийде!

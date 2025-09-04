@@ -1,0 +1,41 @@
+{
+  "module": "chunking_sync",
+  "total_searches": 4,
+  "search_urls": [
+    {
+      "url": "https://github.com/search?q=whisper alignment python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "whisper forced alignment",
+      "expected": "WhisperX та аналоги"
+    },
+    {
+      "url": "https://github.com/search?q=subtitle synchronization python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "subtitle synchronization",
+      "expected": "Синхронізація субтитрів"
+    },
+    {
+      "url": "https://github.com/search?q=speech text alignment python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "speech text alignment",
+      "expected": "Аудіо-текст вирівнювання"
+    },
+    {
+      "url": "https://github.com/search?q=spacy chunking python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "spacy text chunking",
+      "expected": "NLP розбиття тексту"
+    }
+  ],
+  "playwright_commands": [
+    "\n# Пошук 1: whisper forced alignment\n# Очікується: WhisperX та аналоги\n# URL: https://github.com/search?q=whisper alignment python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=whisper alignment python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_chunking_sync_1.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 2: subtitle synchronization\n# Очікується: Синхронізація субтитрів\n# URL: https://github.com/search?q=subtitle synchronization python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=subtitle synchronization python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_chunking_sync_2.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 3: speech text alignment\n# Очікується: Аудіо-текст вирівнювання\n# URL: https://github.com/search?q=speech text alignment python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=speech text alignment python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_chunking_sync_3.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 4: spacy text chunking\n# Очікується: NLP розбиття тексту\n# URL: https://github.com/search?q=spacy chunking python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=spacy chunking python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_chunking_sync_4.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n"
+  ],
+  "extraction_fields": [
+    "repository_name",
+    "stars_count",
+    "description",
+    "language",
+    "license",
+    "last_updated",
+    "topics"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "module": "text_to_speech",
+  "total_searches": 4,
+  "search_urls": [
+    {
+      "url": "https://github.com/search?q=coqui tts python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "coqui tts python",
+      "expected": "Coqui TTS реалізації"
+    },
+    {
+      "url": "https://github.com/search?q=bark voice synthesis python language:Python stars:>200&type=repositories&s=stars&o=desc",
+      "query": "bark voice synthesis",
+      "expected": "Bark TTS моделі"
+    },
+    {
+      "url": "https://github.com/search?q=elevenlabs python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "elevenlabs python sdk",
+      "expected": "ElevenLabs API клієнти"
+    },
+    {
+      "url": "https://github.com/search?q=XTTS voice cloning python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "XTTS voice cloning",
+      "expected": "XTTS імплементації"
+    }
+  ],
+  "playwright_commands": [
+    "\n# Пошук 1: coqui tts python\n# Очікується: Coqui TTS реалізації\n# URL: https://github.com/search?q=coqui tts python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=coqui tts python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_to_speech_1.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 2: bark voice synthesis\n# Очікується: Bark TTS моделі\n# URL: https://github.com/search?q=bark voice synthesis python language:Python stars:>200&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=bark voice synthesis python language:Python stars:>200&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_to_speech_2.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 3: elevenlabs python sdk\n# Очікується: ElevenLabs API клієнти\n# URL: https://github.com/search?q=elevenlabs python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=elevenlabs python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_to_speech_3.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 4: XTTS voice cloning\n# Очікується: XTTS імплементації\n# URL: https://github.com/search?q=XTTS voice cloning python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=XTTS voice cloning python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_text_to_speech_4.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n"
+  ],
+  "extraction_fields": [
+    "repository_name",
+    "stars_count",
+    "description",
+    "language",
+    "license",
+    "last_updated",
+    "topics"
+  ]
+}

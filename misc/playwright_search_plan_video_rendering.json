@@ -1,0 +1,41 @@
+{
+  "module": "video_rendering",
+  "total_searches": 4,
+  "search_urls": [
+    {
+      "url": "https://github.com/search?q=moviepy python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "moviepy video editing",
+      "expected": "MoviePy розширення"
+    },
+    {
+      "url": "https://github.com/search?q=ffmpeg python wrapper language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "ffmpeg python wrapper",
+      "expected": "FFmpeg Python інтеграція"
+    },
+    {
+      "url": "https://github.com/search?q=subtitle animation python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "subtitle animation",
+      "expected": "Анімовані субтитри"
+    },
+    {
+      "url": "https://github.com/search?q=manim animation python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "manim animation",
+      "expected": "Manim бібліотеки"
+    }
+  ],
+  "playwright_commands": [
+    "\n# Пошук 1: moviepy video editing\n# Очікується: MoviePy розширення\n# URL: https://github.com/search?q=moviepy python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=moviepy python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_video_rendering_1.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 2: ffmpeg python wrapper\n# Очікується: FFmpeg Python інтеграція\n# URL: https://github.com/search?q=ffmpeg python wrapper language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=ffmpeg python wrapper language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_video_rendering_2.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 3: subtitle animation\n# Очікується: Анімовані субтитри\n# URL: https://github.com/search?q=subtitle animation python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=subtitle animation python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_video_rendering_3.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 4: manim animation\n# Очікується: Manim бібліотеки\n# URL: https://github.com/search?q=manim animation python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=manim animation python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_video_rendering_4.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n"
+  ],
+  "extraction_fields": [
+    "repository_name",
+    "stars_count",
+    "description",
+    "language",
+    "license",
+    "last_updated",
+    "topics"
+  ]
+}

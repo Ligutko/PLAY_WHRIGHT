@@ -1,0 +1,59 @@
+{
+  "whisperx": {
+    "model_size": "large-v3",
+    "device": "auto",
+    "batch_size": 16,
+    "compute_type": "float16",
+    "language": null,
+    "condition_on_previous_text": false,
+    "temperature": 0.0,
+    "compression_ratio_threshold": 2.4,
+    "logprob_threshold": -1.0,
+    "no_speech_threshold": 0.6,
+    "word_timestamps": true,
+    "prepend_punctuations": "\"'¿([{-",
+    "append_punctuations": "\"'.。,，!！?？:：\")]}、",
+    "vad_onset": 0.500,
+    "vad_offset": 0.363,
+    "chunk_size": 30,
+    "max_new_tokens": null,
+    "clip_timestamps": null,
+    "hallucination_silence_threshold": null
+  },
+  "pyannote": {
+    "segmentation_model": "pyannote/segmentation-3.0",
+    "embedding_model": "pyannote/wespeaker-voxceleb-resnet34-LM",
+    "clustering_method": "centroid",
+    "min_cluster_size": 12,
+    "threshold": 0.7045654963945799,
+    "device": "auto",
+    "use_auth_token": null
+  },
+  "subtitle": {
+    "max_line_length": 45,
+    "min_char_length_splitter": 30,
+    "max_line_count": 2,
+    "min_segment_duration": 0.5,
+    "max_segment_duration": 6.0,
+    "advanced_splitting": true,
+    "include_speaker_labels": false,
+    "format_type": "srt"
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "mono": true,
+    "normalize": true,
+    "trim_silence": false,
+    "noise_reduction": false,
+    "backend": "torchaudio"
+  },
+  "system": {
+    "temp_dir": "./temp",
+    "output_dir": "./output",
+    "cache_dir": "./cache",
+    "log_level": "INFO",
+    "max_workers": 4,
+    "memory_limit_gb": 8.0,
+    "gpu_memory_fraction": 0.8
+  }
+}

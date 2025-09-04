@@ -1,0 +1,27 @@
+# 🎤 ПРОФЕСІЙНІ TTS БІБЛІОТЕКИ ДЛЯ ЕМОЦІЙНОГО МОВЛЕННЯ
+
+# Основні TTS та аудіо бібліотеки
+pyttsx3>=2.90
+gtts>=2.4.0
+requests>=2.31.0
+
+# Професійна аудіо обробка
+librosa>=0.10.1
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Емоційний TTS та AI
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+TTS>=0.21.0
+
+# Покращені TTS провайдери
+elevenlabs>=0.2.26
+openai>=1.0.0
+azure-cognitiveservices-speech>=1.32.0
+
+# GUI та утиліти
+PyQt6>=6.5.0
+Pillow>=10.0.0

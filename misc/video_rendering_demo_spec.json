@@ -1,0 +1,51 @@
+{
+  "demo_type": "Video Rendering Component Mock",
+  "target_video": {
+    "resolution": "1920x1080",
+    "fps": 24,
+    "duration": "14 seconds",
+    "format": "MP4"
+  },
+  "composition": {
+    "background": "Animated gradient (dark blue theme)",
+    "subtitles": [
+      {
+        "text": "Вітаю на уроці штучного інтелекту!",
+        "timing": "0.0-3.0s",
+        "style": "Fade in/out",
+        "language": "Ukrainian"
+      },
+      {
+        "text": "Today we explore machine learning concepts",
+        "timing": "3.5-7.0s",
+        "style": "Slide up animation",
+        "language": "English"
+      },
+      {
+        "text": "Нейронні мережі - основа глибокого навчання",
+        "timing": "7.5-11.0s",
+        "style": "Highlight effect",
+        "language": "Ukrainian"
+      },
+      {
+        "text": "Let's see how it works in practice",
+        "timing": "11.5-14.0s",
+        "style": "Typewriter animation",
+        "language": "English"
+      }
+    ]
+  },
+  "technical_features": {
+    "subtitle_rendering": "MoviePy TextClip with custom styling",
+    "animation_effects": "Fade, slide, highlight transitions",
+    "background_animation": "Gradient with sine wave modulation",
+    "bilingual_support": "Ukrainian + English seamless switching",
+    "performance": "CPU-optimized rendering pipeline"
+  },
+  "integration_points": {
+    "input_from_tts": "Audio file + timestamp data",
+    "subtitle_sync": "Frame-accurate timing",
+    "output_format": "MP4 ready for distribution",
+    "modular_design": "Pluggable subtitle styles"
+  }
+}

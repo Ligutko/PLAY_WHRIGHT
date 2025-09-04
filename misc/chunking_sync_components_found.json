@@ -1,0 +1,27 @@
+{
+  "module": {
+    "name": "⏱️ Chunking & Synchronization",
+    "queries": [
+      "whisper forced alignment",
+      "whisperx word timestamps",
+      "subtitle synchronization python",
+      "speech text alignment",
+      "aeneas forced alignment",
+      "spacy text chunking"
+    ],
+    "min_stars": 50
+  },
+  "analysis": {
+    "total_found": 0,
+    "criteria_analysis": {
+      "python_repos": 0,
+      "high_stars": 0,
+      "recent_updates": 0,
+      "good_license": 0,
+      "all_criteria": 0
+    },
+    "top_recommendations": []
+  },
+  "repositories": [],
+  "search_date": "2025-08-11"
+}

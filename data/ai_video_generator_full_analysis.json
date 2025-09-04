@@ -1,0 +1,187 @@
+{
+  "project": "AI Video Lesson Generator",
+  "search_date": "2025-08-11",
+  "modules_analyzed": 5,
+  "total_components_found": 2,
+  "results": {
+    "text_generation": [
+      {
+        "full_name": "anthropics/anthropic-retrieval-demo",
+        "name": "anthropic-retrieval-demo",
+        "owner": "anthropics",
+        "description": "Lightweight demo using the Anthropic Python SDK to experiment with Claude's Search and Retrieval capabilities over a variety of knowledge bases (Elasticsearch, vector databases, web search, and Wikipedia).",
+        "stars": 165,
+        "forks": 43,
+        "language": "Python",
+        "license": "MIT License",
+        "created_at": "2023-09-08T23:41:15+00:00",
+        "updated_at": "2025-07-30T16:11:18+00:00",
+        "is_recent": true,
+        "url": "https://github.com/anthropics/anthropic-retrieval-demo",
+        "clone_url": "https://github.com/anthropics/anthropic-retrieval-demo.git",
+        "topics": [],
+        "has_readme": false,
+        "languages": [],
+        "last_commit": "",
+        "main_language_percent": 0,
+        "recommendation_score": 74.6
+      }
+    ],
+    "text_to_speech": [
+      {
+        "full_name": "gpustack/vox-box",
+        "name": "vox-box",
+        "owner": "gpustack",
+        "description": "A text-to-speech and speech-to-text server compatible with the OpenAI API, supporting Whisper, FunASR, Bark, and CosyVoice backends.",
+        "stars": 148,
+        "forks": 22,
+        "language": "Python",
+        "license": "Apache License 2.0",
+        "created_at": "2024-11-21T03:26:00+00:00",
+        "updated_at": "2025-08-10T04:14:24+00:00",
+        "is_recent": true,
+        "url": "https://github.com/gpustack/vox-box",
+        "clone_url": "https://github.com/gpustack/vox-box.git",
+        "topics": [
+          "asr",
+          "audio-processing",
+          "openai-compatible-api",
+          "python",
+          "speech-to-text",
+          "stt",
+          "text-to-speech",
+          "tts"
+        ],
+        "has_readme": false,
+        "languages": [],
+        "last_commit": "",
+        "main_language_percent": 0,
+        "recommendation_score": 243.6
+      }
+    ],
+    "chunking_sync": [],
+    "video_rendering": [],
+    "task_dispatcher": []
+  },
+  "search_plan": {
+    "text_generation": {
+      "name": "📝 Text Generation (LLM)",
+      "description": "Генерація сценаріїв для відеоуроків",
+      "required_tech": [
+        "Ollama",
+        "OpenHermes",
+        "Mistral",
+        "Phi-3",
+        "LLAMA",
+        "OpenAI",
+        "Claude"
+      ],
+      "search_queries": [
+        "ollama python client integration",
+        "openai gpt python wrapper",
+        "claude anthropic python sdk",
+        "local llm inference python",
+        "mistral phi-3 python integration",
+        "llama model python client",
+        "lesson script generation ai",
+        "educational content generation llm"
+      ],
+      "min_stars": 100,
+      "criteria": "Інтеграція з LLM моделями, підтримка локальних та хмарних API"
+    },
+    "text_to_speech": {
+      "name": "🔊 Text-to-Speech (TTS)",
+      "description": "Озвучка сценаріїв",
+      "required_tech": [
+        "Coqui TTS",
+        "Bark",
+        "XTTS",
+        "Silero",
+        "ElevenLabs"
+      ],
+      "search_queries": [
+        "coqui tts python integration",
+        "bark text to speech python",
+        "xtts voice cloning python",
+        "silero tts models python",
+        "elevenlabs api python sdk",
+        "tortoise tts python implementation",
+        "voice synthesis python library",
+        "multilingual tts python"
+      ],
+      "min_stars": 50,
+      "criteria": "Підтримка української мови, якість голосу, швидкість синтезу"
+    },
+    "chunking_sync": {
+      "name": "⏱️ Chunking & Synchronization",
+      "description": "Розбиття тексту та синхронізація з аудіо",
+      "required_tech": [
+        "spaCy",
+        "sentence-transformers",
+        "Whisper",
+        "WhisperX",
+        "aeneas",
+        "langdetect"
+      ],
+      "search_queries": [
+        "spacy nlp text chunking python",
+        "sentence transformers semantic segmentation",
+        "whisper forced alignment python",
+        "whisperx word level timestamps",
+        "aeneas audio text alignment",
+        "langdetect multilingual detection",
+        "audio subtitle synchronization python",
+        "speech text alignment python"
+      ],
+      "min_stars": 50,
+      "criteria": "Точність синхронізації, підтримка мов, word-level timestamps"
+    },
+    "video_rendering": {
+      "name": "🎬 Video Rendering",
+      "description": "Створення фінального відео з субтитрами",
+      "required_tech": [
+        "MoviePy",
+        "FFmpeg",
+        "Manim",
+        "Pillow",
+        "OpenCV"
+      ],
+      "search_queries": [
+        "moviepy video editing python",
+        "ffmpeg python wrapper",
+        "manim mathematical animation",
+        "pillow image processing python",
+        "opencv video processing python",
+        "subtitle animation python",
+        "video composition python library",
+        "animated subtitles python"
+      ],
+      "min_stars": 100,
+      "criteria": "Якість рендерингу, анімація субтитрів, продуктивність"
+    },
+    "task_dispatcher": {
+      "name": "⚙️ Task Dispatcher & GUI",
+      "description": "Пакетна обробка та інтерфейс користувача",
+      "required_tech": [
+        "PyQt6",
+        "PySide6",
+        "DearPyGui",
+        "FastAPI",
+        "asyncio",
+        "multiprocessing"
+      ],
+      "search_queries": [
+        "pyqt6 desktop application python",
+        "pyside6 qt python gui",
+        "dearpygui immediate mode gui python",
+        "fastapi async web framework",
+        "asyncio task queue python",
+        "multiprocessing parallel python",
+        "batch video processing python",
+        "desktop gui video editor python"
+      ],
+      "min_stars": 200,
+      "criteria": "Стабільність GUI, продуктивність, кросплатформеність"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "module": {
+    "name": "🎬 Video Rendering",
+    "description": "Створення фінального відео з субтитрами",
+    "required_tech": [
+      "MoviePy",
+      "FFmpeg",
+      "Manim",
+      "Pillow",
+      "OpenCV"
+    ],
+    "search_queries": [
+      "moviepy video editing python",
+      "ffmpeg python wrapper",
+      "manim mathematical animation",
+      "pillow image processing python",
+      "opencv video processing python",
+      "subtitle animation python",
+      "video composition python library",
+      "animated subtitles python"
+    ],
+    "min_stars": 100,
+    "criteria": "Якість рендерингу, анімація субтитрів, продуктивність"
+  },
+  "analysis": {
+    "total_found": 0,
+    "criteria_analysis": {
+      "python_repos": 0,
+      "high_stars": 0,
+      "recent_updates": 0,
+      "good_license": 0,
+      "all_criteria": 0
+    },
+    "top_recommendations": []
+  },
+  "repositories": []
+}

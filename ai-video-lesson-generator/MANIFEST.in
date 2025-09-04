@@ -1,0 +1,21 @@
+include README.md
+include requirements.txt
+include LICENSE
+include MANIFEST.in
+
+recursive-include config *.json *.yaml *.yml
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include forced_alignment *.py
+
+exclude *.pyc
+exclude */__pycache__/*
+exclude .git/*
+exclude .pytest_cache/*
+exclude build/*
+exclude dist/*
+exclude *.egg-info/*
+
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .DS_Store

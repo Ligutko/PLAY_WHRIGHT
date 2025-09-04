@@ -1,0 +1,33 @@
+# Тестовий урок: Привітання англійською
+
+[UA] Привіт! Мене звати Анна, і сьогодні ми вивчимо як правильно вітатися англійською мовою.
+
+[EN] Hello! My name is Anna, and today we will learn how to greet people in English.
+
+[UA] Найпростіше привітання - це "Hello". Його можна використовувати у будь-який час дня.
+
+[EN] Hello! Nice to meet you!
+
+[UA] Вранці ми говоримо "Good morning" до 12:00.
+
+[EN] Good morning! How are you today?
+
+[UA] Після обіду використовуємо "Good afternoon".
+
+[EN] Good afternoon! How is your day going?
+
+[UA] Ввечері кажемо "Good evening".
+
+[EN] Good evening! It's nice to see you.
+
+[UA] Коли зустрічаємо когось уперше, говоримо:
+
+[EN] Nice to meet you!
+
+[UA] А коли бачимо знайому людину:
+
+[EN] Nice to see you again!
+
+[UA] Ось і все! Тепер ви знаєте основні привітання англійською. Практикуйтеся щодня!
+
+[EN] Practice makes perfect! See you next lesson!

@@ -1,0 +1,62 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.2,
+    "text": "Вітаю на нашому уроці про штучний інтелект!"
+  },
+  {
+    "start": 3.5,
+    "end": 6.8,
+    "text": "Hello and welcome to our AI lesson!"
+  },
+  {
+    "start": 7.2,
+    "end": 11.5,
+    "text": "Штучний інтелект - це здатність машин виконувати завдання."
+  },
+  {
+    "start": 12.0,
+    "end": 16.3,
+    "text": "Artificial Intelligence is the ability of machines to perform tasks."
+  },
+  {
+    "start": 17.0,
+    "end": 20.1,
+    "text": "Існує три основні типи штучного інтелекту."
+  },
+  {
+    "start": 20.5,
+    "end": 23.8,
+    "text": "There are three main types of artificial intelligence."
+  },
+  {
+    "start": 24.5,
+    "end": 27.8,
+    "text": "Вузький ШІ - спеціалізований для конкретних завдань."
+  },
+  {
+    "start": 28.2,
+    "end": 31.0,
+    "text": "Narrow AI is specialized for specific tasks."
+  },
+  {
+    "start": 32.0,
+    "end": 35.5,
+    "text": "ШІ використовується в медицині, транспорті, освіті."
+  },
+  {
+    "start": 36.0,
+    "end": 39.8,
+    "text": "AI is used in medicine, transportation, education."
+  },
+  {
+    "start": 40.5,
+    "end": 43.2,
+    "text": "Дякую за увагу! До зустрічі на наступному уроці."
+  },
+  {
+    "start": 43.7,
+    "end": 46.5,
+    "text": "Thank you for your attention! See you in the next lesson."
+  }
+]

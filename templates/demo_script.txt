@@ -1,0 +1,30 @@
+# Урок: Основи штучного інтелекту
+
+## Вступ
+Вітаю на нашому уроці про штучний інтелект!
+Hello and welcome to our AI lesson!
+
+## Визначення
+Штучний інтелект - це здатність машин виконувати завдання, які зазвичай потребують людського інтелекту.
+Artificial Intelligence is the ability of machines to perform tasks that typically require human intelligence.
+
+## Типи ШІ
+Існує три основні типи штучного інтелекту.
+There are three main types of artificial intelligence.
+
+Вузький ШІ - спеціалізований для конкретних завдань.
+Narrow AI is specialized for specific tasks.
+
+Загальний ШІ - може виконувати будь-які інтелектуальні завдання.
+General AI can perform any intellectual task.
+
+Супер ШІ - перевершує людські здібності в усіх сферах.
+Super AI surpasses human capabilities in all areas.
+
+## Застосування
+ШІ використовується в медицині, транспорті, освіті та багатьох інших сферах.
+AI is used in medicine, transportation, education and many other fields.
+
+## Висновки
+Дякую за увагу! До зустрічі на наступному уроці.
+Thank you for your attention! See you in the next lesson.

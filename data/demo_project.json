@@ -1,0 +1,23 @@
+{
+  "name": "Урок: Основи ШІ",
+  "created": "2024-08-11",
+  "status": "completed",
+  "files": {
+    "script": "demo_script.txt",
+    "audio": "demo_audio.wav",
+    "timestamps": "demo_timestamps.json",
+    "video": "demo_final_video.mp4"
+  },
+  "settings": {
+    "tts_model": "XTTS v2",
+    "video_resolution": "1920x1080",
+    "subtitle_style": "modern",
+    "language": "bilingual_ua_en"
+  },
+  "statistics": {
+    "duration": "46.5 seconds",
+    "segments": 12,
+    "words": 127,
+    "file_size": "15.2 MB"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.7406802721088437,
+    "text": "Hello, welcome to our AI lesson!",
+    "language": "en"
+  },
+  {
+    "start": 3.2406802721088437,
+    "end": 6.852108843537415,
+    "text": "Today we will learn about artificial intelligence.",
+    "language": "en"
+  },
+  {
+    "start": 7.352108843537415,
+    "end": 10.394648526077098,
+    "text": "Machine learning is a subset of AI.",
+    "language": "en"
+  },
+  {
+    "start": 10.894648526077098,
+    "end": 13.182539682539684,
+    "text": "Thank you for your attention!",
+    "language": "en"
+  }
+]

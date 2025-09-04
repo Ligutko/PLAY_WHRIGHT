@@ -1,0 +1,123 @@
+{
+  "module": {
+    "name": "🔊 Text-to-Speech (TTS)",
+    "description": "Озвучка сценаріїв",
+    "required_tech": [
+      "Coqui TTS",
+      "Bark",
+      "XTTS",
+      "Silero",
+      "ElevenLabs"
+    ],
+    "search_queries": [
+      "coqui tts python integration",
+      "bark text to speech python",
+      "xtts voice cloning python",
+      "silero tts models python",
+      "elevenlabs api python sdk",
+      "tortoise tts python implementation",
+      "voice synthesis python library",
+      "multilingual tts python"
+    ],
+    "min_stars": 50,
+    "criteria": "Підтримка української мови, якість голосу, швидкість синтезу"
+  },
+  "analysis": {
+    "total_found": 2,
+    "criteria_analysis": {
+      "python_repos": 2,
+      "high_stars": 2,
+      "recent_updates": 2,
+      "good_license": 1,
+      "all_criteria": 1
+    },
+    "top_recommendations": [
+      {
+        "full_name": "gpustack/vox-box",
+        "name": "vox-box",
+        "owner": "gpustack",
+        "description": "A text-to-speech and speech-to-text server compatible with the OpenAI API, supporting Whisper, FunASR, Bark, and CosyVoice backends.",
+        "stars": 148,
+        "forks": 22,
+        "language": "Python",
+        "license": "Apache License 2.0",
+        "created_at": "2024-11-21T03:26:00+00:00",
+        "updated_at": "2025-08-10T04:14:24+00:00",
+        "is_recent": true,
+        "url": "https://github.com/gpustack/vox-box",
+        "clone_url": "https://github.com/gpustack/vox-box.git",
+        "topics": [
+          "asr",
+          "audio-processing",
+          "openai-compatible-api",
+          "python",
+          "speech-to-text",
+          "stt",
+          "text-to-speech",
+          "tts"
+        ],
+        "has_readme": false,
+        "languages": [],
+        "last_commit": "",
+        "main_language_percent": 0,
+        "recommendation_score": 243.6
+      }
+    ]
+  },
+  "repositories": [
+    {
+      "full_name": "gpustack/vox-box",
+      "name": "vox-box",
+      "owner": "gpustack",
+      "description": "A text-to-speech and speech-to-text server compatible with the OpenAI API, supporting Whisper, FunASR, Bark, and CosyVoice backends.",
+      "stars": 148,
+      "forks": 22,
+      "language": "Python",
+      "license": "Apache License 2.0",
+      "created_at": "2024-11-21T03:26:00+00:00",
+      "updated_at": "2025-08-10T04:14:24+00:00",
+      "is_recent": true,
+      "url": "https://github.com/gpustack/vox-box",
+      "clone_url": "https://github.com/gpustack/vox-box.git",
+      "topics": [
+        "asr",
+        "audio-processing",
+        "openai-compatible-api",
+        "python",
+        "speech-to-text",
+        "stt",
+        "text-to-speech",
+        "tts"
+      ],
+      "has_readme": false,
+      "languages": [],
+      "last_commit": "",
+      "main_language_percent": 0,
+      "recommendation_score": 243.6
+    },
+    {
+      "full_name": "jgravelle/GroqCasters",
+      "name": "GroqCasters",
+      "owner": "jgravelle",
+      "description": "GroqCasters is a Python application that generates podcast scripts and corresponding audio using AI technologies. It leverages PocketGroq for script generation and Bark for text-to-speech conversion, allowing for custom voice cloning.",
+      "stars": 132,
+      "forks": 43,
+      "language": "Python",
+      "license": "Unknown",
+      "created_at": "2024-09-20T21:04:21+00:00",
+      "updated_at": "2025-08-06T13:57:41+00:00",
+      "is_recent": true,
+      "url": "https://github.com/jgravelle/GroqCasters",
+      "clone_url": "https://github.com/jgravelle/GroqCasters.git",
+      "topics": [
+        "notebooklm",
+        "podcast",
+        "podcasting"
+      ],
+      "has_readme": false,
+      "languages": [],
+      "last_commit": "",
+      "main_language_percent": 0
+    }
+  ]
+}

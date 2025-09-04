@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp"
+      ],
+      "env": {
+        "PLAYWRIGHT_BROWSER": "chromium",
+        "PLAYWRIGHT_TIMEOUT": "30000"
+      }
+    }
+  },
+  "browser": {
+    "headless": false,
+    "timeout": 30000,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36"
+  },
+  "search": {
+    "engines": {
+      "github": {
+        "baseUrl": "https://github.com/search",
+        "queryParam": "q",
+        "filters": {
+          "type": "repositories",
+          "sort": "stars",
+          "order": "desc"
+        }
+      },
+      "google": {
+        "baseUrl": "https://www.google.com/search",
+        "queryParam": "q"
+      }
+    }
+  }
+}

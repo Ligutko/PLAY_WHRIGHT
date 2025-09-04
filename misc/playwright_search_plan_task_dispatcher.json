@@ -1,0 +1,41 @@
+{
+  "module": "task_dispatcher",
+  "total_searches": 4,
+  "search_urls": [
+    {
+      "url": "https://github.com/search?q=pyqt6 application python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "pyqt6 desktop application",
+      "expected": "PyQt6 додатки"
+    },
+    {
+      "url": "https://github.com/search?q=fastapi python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "fastapi async framework",
+      "expected": "FastAPI розширення"
+    },
+    {
+      "url": "https://github.com/search?q=task queue python language:Python stars:>100&type=repositories&s=stars&o=desc",
+      "query": "python task queue",
+      "expected": "Черги завдань"
+    },
+    {
+      "url": "https://github.com/search?q=dearpygui python language:Python stars:>50&type=repositories&s=stars&o=desc",
+      "query": "dearpygui gui",
+      "expected": "DearPyGui проєкти"
+    }
+  ],
+  "playwright_commands": [
+    "\n# Пошук 1: pyqt6 desktop application\n# Очікується: PyQt6 додатки\n# URL: https://github.com/search?q=pyqt6 application python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=pyqt6 application python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_task_dispatcher_1.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 2: fastapi async framework\n# Очікується: FastAPI розширення\n# URL: https://github.com/search?q=fastapi python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=fastapi python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_task_dispatcher_2.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 3: python task queue\n# Очікується: Черги завдань\n# URL: https://github.com/search?q=task queue python language:Python stars:>100&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=task queue python language:Python stars:>100&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_task_dispatcher_3.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n",
+    "\n# Пошук 4: dearpygui gui\n# Очікується: DearPyGui проєкти\n# URL: https://github.com/search?q=dearpygui python language:Python stars:>50&type=repositories&s=stars&o=desc\n\n# Команди для MCP Playwright:\nplaywright.goto(\"https://github.com/search?q=dearpygui python language:Python stars:>50&type=repositories&s=stars&o=desc\")\nplaywright.wait_for_load_state(\"networkidle\")\nplaywright.screenshot(\"search_task_dispatcher_4.png\")\n\n# Витягнути інформацію про репозиторії\nrepositories = playwright.locator('[data-testid=\"results-list\"] .search-title a')\nstars = playwright.locator('[data-testid=\"results-list\"] .text-bold')\ndescriptions = playwright.locator('[data-testid=\"results-list\"] p')\n\n# Зберегти результати для подальшого аналізу\n"
+  ],
+  "extraction_fields": [
+    "repository_name",
+    "stars_count",
+    "description",
+    "language",
+    "license",
+    "last_updated",
+    "topics"
+  ]
+}

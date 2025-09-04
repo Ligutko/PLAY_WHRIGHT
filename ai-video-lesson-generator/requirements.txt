@@ -1,0 +1,63 @@
+# AI Video Lesson Generator - Forced Alignment Requirements
+# =========================================================
+
+# Core Dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+numpy>=1.21.0
+scipy>=1.9.0
+librosa>=0.10.0
+soundfile>=0.12.1
+
+# WhisperX Dependencies
+openai-whisper>=20230314
+faster-whisper>=0.9.0
+ctranslate2>=3.20.0
+
+# Pyannote Audio Dependencies  
+pyannote-audio>=3.1.0
+pytorch-lightning>=2.0.0
+speechbrain>=0.5.0
+
+# Audio Processing
+pydub>=0.25.1
+ffmpeg-python>=0.2.0
+
+# Text Processing
+regex>=2023.0.0
+jiwer>=3.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# System Utilities
+psutil>=5.9.0
+tqdm>=4.65.0
+click>=8.1.0
+
+# Configuration and Data
+pyyaml>=6.0
+python-dotenv>=1.0.0
+dataclasses-json>=0.6.0
+
+# Development and Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Optional Enhanced Features
+# webrtcvad>=2.0.10  # Voice Activity Detection
+# noisereduce>=3.0.0  # Noise Reduction
+# auditok>=0.2.0     # Audio Segmentation
+
+# HuggingFace Hub (for model downloads)
+huggingface-hub>=0.16.0
+
+# Jupyter Notebook Support (optional)
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0

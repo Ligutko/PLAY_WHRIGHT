@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "⏱️ Chunking & Synchronization",
+    "description": "Розбиття тексту та синхронізація з аудіо",
+    "required_tech": [
+      "spaCy",
+      "sentence-transformers",
+      "Whisper",
+      "WhisperX",
+      "aeneas",
+      "langdetect"
+    ],
+    "search_queries": [
+      "spacy nlp text chunking python",
+      "sentence transformers semantic segmentation",
+      "whisper forced alignment python",
+      "whisperx word level timestamps",
+      "aeneas audio text alignment",
+      "langdetect multilingual detection",
+      "audio subtitle synchronization python",
+      "speech text alignment python"
+    ],
+    "min_stars": 50,
+    "criteria": "Точність синхронізації, підтримка мов, word-level timestamps"
+  },
+  "analysis": {
+    "total_found": 0,
+    "criteria_analysis": {
+      "python_repos": 0,
+      "high_stars": 0,
+      "recent_updates": 0,
+      "good_license": 0,
+      "all_criteria": 0
+    },
+    "top_recommendations": []
+  },
+  "repositories": []
+}

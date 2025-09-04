@@ -1,0 +1,136 @@
+{
+  "component_search_queries": {
+    "text_generation": [
+      {
+        "query": "ollama python client github",
+        "github_search": "ollama python language:Python stars:>100",
+        "expected": "Клієнти для роботи з Ollama LLM"
+      },
+      {
+        "query": "openai python sdk github",
+        "github_search": "openai python language:Python stars:>500",
+        "expected": "Офіційні та неофіційні OpenAI SDK"
+      },
+      {
+        "query": "anthropic claude python sdk",
+        "github_search": "anthropic claude python language:Python stars:>50",
+        "expected": "Claude API інтеграція"
+      },
+      {
+        "query": "local llm inference python",
+        "github_search": "llm inference python language:Python stars:>100",
+        "expected": "Локальні LLM сервери"
+      }
+    ],
+    
+    "text_to_speech": [
+      {
+        "query": "coqui tts python",
+        "github_search": "coqui tts python language:Python stars:>100",
+        "expected": "Coqui TTS реалізації"
+      },
+      {
+        "query": "bark voice synthesis",
+        "github_search": "bark voice synthesis python language:Python stars:>200",
+        "expected": "Bark TTS моделі"
+      },
+      {
+        "query": "elevenlabs python sdk",
+        "github_search": "elevenlabs python language:Python stars:>50",
+        "expected": "ElevenLabs API клієнти"
+      },
+      {
+        "query": "XTTS voice cloning",
+        "github_search": "XTTS voice cloning python language:Python stars:>50",
+        "expected": "XTTS імплементації"
+      }
+    ],
+    
+    "chunking_sync": [
+      {
+        "query": "whisper forced alignment",
+        "github_search": "whisper alignment python language:Python stars:>100",
+        "expected": "WhisperX та аналоги"
+      },
+      {
+        "query": "subtitle synchronization",
+        "github_search": "subtitle synchronization python language:Python stars:>50",
+        "expected": "Синхронізація субтитрів"
+      },
+      {
+        "query": "speech text alignment",
+        "github_search": "speech text alignment python language:Python stars:>50",
+        "expected": "Аудіо-текст вирівнювання"
+      },
+      {
+        "query": "spacy text chunking",
+        "github_search": "spacy chunking python language:Python stars:>50",
+        "expected": "NLP розбиття тексту"
+      }
+    ],
+    
+    "video_rendering": [
+      {
+        "query": "moviepy video editing",
+        "github_search": "moviepy python language:Python stars:>100",
+        "expected": "MoviePy розширення"
+      },
+      {
+        "query": "ffmpeg python wrapper",
+        "github_search": "ffmpeg python wrapper language:Python stars:>100",
+        "expected": "FFmpeg Python інтеграція"
+      },
+      {
+        "query": "subtitle animation",
+        "github_search": "subtitle animation python language:Python stars:>50",
+        "expected": "Анімовані субтитри"
+      },
+      {
+        "query": "manim animation",
+        "github_search": "manim animation python language:Python stars:>100",
+        "expected": "Manim бібліотеки"
+      }
+    ],
+    
+    "task_dispatcher": [
+      {
+        "query": "pyqt6 desktop application",
+        "github_search": "pyqt6 application python language:Python stars:>100",
+        "expected": "PyQt6 додатки"
+      },
+      {
+        "query": "fastapi async framework",
+        "github_search": "fastapi python language:Python stars:>100",
+        "expected": "FastAPI розширення"
+      },
+      {
+        "query": "python task queue",
+        "github_search": "task queue python language:Python stars:>100",
+        "expected": "Черги завдань"
+      },
+      {
+        "query": "dearpygui gui",
+        "github_search": "dearpygui python language:Python stars:>50",
+        "expected": "DearPyGui проєкти"
+      }
+    ]
+  },
+  
+  "playwright_search_plan": {
+    "base_url": "https://github.com/search",
+    "search_params": {
+      "type": "repositories",
+      "sort": "stars",
+      "order": "desc"
+    },
+    "extraction_fields": [
+      "repository_name",
+      "stars_count", 
+      "description",
+      "language",
+      "license",
+      "last_updated",
+      "topics"
+    ]
+  }
+}

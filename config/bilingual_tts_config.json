@@ -1,0 +1,53 @@
+{
+  "tts_settings": {
+    "model": "tts_models/multilingual/multi-dataset/xtts_v2",
+    "alternative_models": [
+      "tts_models/multilingual/multi-dataset/bark"
+    ],
+    "reference_voice_path": "./assets/instructor_voice.wav",
+    "output_sample_rate": 22050,
+    "chunk_max_length": 250,
+    "language_detection": true,
+    "voice_cloning": true
+  },
+  "language_settings": {
+    "supported_languages": [
+      "uk",
+      "en",
+      "ru"
+    ],
+    "default_language": "en",
+    "fallback_mapping": {
+      "uk": "ru",
+      "unknown": "en"
+    }
+  },
+  "performance_settings": {
+    "use_gpu": true,
+    "batch_size": 1,
+    "cache_models": true,
+    "parallel_processing": false,
+    "speed_optimization": "balanced"
+  },
+  "output_settings": {
+    "audio_format": "wav",
+    "pause_between_segments": 0.5,
+    "normalize_audio": true,
+    "create_timestamps": true,
+    "create_subtitles": true
+  },
+  "lesson_templates": {
+    "intro": {
+      "uk": "Привіт! Сьогодні ми вивчаємо {topic}.",
+      "en": "Hello! Today we are studying {topic}."
+    },
+    "transition": {
+      "uk": "Тепер розглянемо {next_topic}.",
+      "en": "Now let's look at {next_topic}."
+    },
+    "conclusion": {
+      "uk": "Дякую за увагу! До зустрічі!",
+      "en": "Thank you for your attention! See you next time!"
+    }
+  }
+}

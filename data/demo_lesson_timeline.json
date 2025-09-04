@@ -1,0 +1,30 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.0,
+    "text": "Вітаю на уроці штучного інтелекту!",
+    "language": "uk",
+    "style": "fade_in"
+  },
+  {
+    "start": 3.5,
+    "end": 7.0,
+    "text": "Today we explore machine learning concepts",
+    "language": "en",
+    "style": "slide_up"
+  },
+  {
+    "start": 7.5,
+    "end": 11.0,
+    "text": "Нейронні мережі - основа глибокого навчання",
+    "language": "uk",
+    "style": "highlight"
+  },
+  {
+    "start": 11.5,
+    "end": 14.0,
+    "text": "Let's see how it works in practice",
+    "language": "en",
+    "style": "typewriter"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "playwright_python": {
+      "command": "python",
+      "args": [
+        "-c",
+        "import sys; import asyncio; from playwright.async_api import async_playwright; print('Playwright MCP Python server started')"
+      ],
+      "env": {
+        "PLAYWRIGHT_BROWSER": "chromium",
+        "PLAYWRIGHT_TIMEOUT": "30000"
+      }
+    }
+  },
+  "fallback_config": {
+    "use_simple_browser": true,
+    "manual_automation": true,
+    "github_api_direct": true
+  }
+}

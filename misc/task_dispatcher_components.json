@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "⚙️ Task Dispatcher & GUI",
+    "description": "Пакетна обробка та інтерфейс користувача",
+    "required_tech": [
+      "PyQt6",
+      "PySide6",
+      "DearPyGui",
+      "FastAPI",
+      "asyncio",
+      "multiprocessing"
+    ],
+    "search_queries": [
+      "pyqt6 desktop application python",
+      "pyside6 qt python gui",
+      "dearpygui immediate mode gui python",
+      "fastapi async web framework",
+      "asyncio task queue python",
+      "multiprocessing parallel python",
+      "batch video processing python",
+      "desktop gui video editor python"
+    ],
+    "min_stars": 200,
+    "criteria": "Стабільність GUI, продуктивність, кросплатформеність"
+  },
+  "analysis": {
+    "total_found": 0,
+    "criteria_analysis": {
+      "python_repos": 0,
+      "high_stars": 0,
+      "recent_updates": 0,
+      "good_license": 0,
+      "all_criteria": 0
+    },
+    "top_recommendations": []
+  },
+  "repositories": []
+}
